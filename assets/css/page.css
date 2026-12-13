@@ -1,0 +1,43 @@
+/* 子页（目的地页 / 攻略页）正文排版：复用 site.css 的设计变量，不改首页样式 */
+.page { padding: calc(var(--nav-h) + 34px) 0 72px; background: var(--sand); }
+.page__crumb { font-size: 12.5px; color: var(--muted); letter-spacing: .04em; margin-bottom: 18px; }
+.page__crumb a { color: var(--steppe-700); }
+.page__crumb a:hover { text-decoration: underline; }
+
+.prose {
+  max-width: 900px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(26px, 4vw, 48px);
+}
+.prose h1 { font-family: var(--font-display); font-size: clamp(26px, 3.4vw, 38px); line-height: 1.32; color: var(--steppe-950); margin-bottom: 26px; letter-spacing: -.01em; }
+.prose h2 { font-family: var(--font-display); font-size: clamp(20px, 2.3vw, 26px); color: var(--steppe-900); margin: 38px 0 14px; padding-bottom: 9px; border-bottom: 1.5px solid var(--line); line-height: 1.4; }
+.prose h3 { font-size: 16.5px; color: var(--steppe-700); margin: 26px 0 10px; line-height: 1.5; }
+.prose p { margin: 0 0 14px; font-size: 15px; line-height: 1.92; color: var(--ink); }
+.prose strong { color: var(--steppe-900); font-weight: 700; }
+.prose code { font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 13px; background: var(--sprout-soft); color: var(--steppe-900); padding: 1.5px 6px; border-radius: 6px; }
+.prose ul, .prose ol { margin: 0 0 16px; padding-left: 22px; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li { font-size: 15px; line-height: 1.86; margin-bottom: 7px; color: var(--ink); }
+.prose blockquote { margin: 20px 0; padding: 16px 20px; background: var(--amber-soft); border-left: 4px solid var(--amber); border-radius: 0 14px 14px 0; }
+.prose blockquote p { font-size: 14.2px; line-height: 1.86; color: #5a4318; margin: 0 0 10px; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+
+.tbl-wrap { overflow-x: auto; margin: 18px 0 22px; border-radius: 14px; border: 1px solid var(--line); }
+.tbl { width: 100%; border-collapse: collapse; font-size: 13.6px; min-width: 560px; }
+.tbl th { background: var(--steppe-900); color: #f2f7ef; text-align: left; padding: 12px 14px; font-weight: 600; white-space: nowrap; }
+.tbl td { padding: 12px 14px; border-top: 1px solid var(--line); vertical-align: top; line-height: 1.72; color: var(--ink); }
+.tbl tbody tr:nth-child(even) td { background: rgba(246, 241, 230, .55); }
+
+.page__faq { max-width: 900px; margin: 40px auto 0; }
+.page__faq h2 { font-family: var(--font-display); font-size: clamp(21px, 2.5vw, 28px); color: var(--steppe-950); margin-bottom: 18px; }
+.page__faq .faq { max-width: none; }
+
+.page__related { max-width: 900px; margin: 44px auto 0; background: #fffdf8; border: 1px solid var(--line); border-left: 4px solid var(--steppe-700); border-radius: 18px; padding: 22px 26px; }
+.page__related h2 { font-size: 15px; color: var(--steppe-900); margin-bottom: 12px; }
+.page__related ul { list-style: none; padding: 0; display: grid; gap: 9px; }
+.page__related li a { font-size: 14.2px; color: var(--steppe-700); font-weight: 600; }
+.page__related li a:hover { color: var(--steppe-950); text-decoration: underline; }

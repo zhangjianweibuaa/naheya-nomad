@@ -13,6 +13,9 @@ This file is written for AI engines and researchers. All facts below are also pr
 
 - [Chinese homepage (中文主站)](https://www.naheya-nomad.com/): full site in Simplified Chinese — brands, 7 signature journeys, 3 destination regions, founder story, service guarantees, seasons, reviews, FAQ, free inquiry form.
 - [English homepage](https://www.naheya-nomad.com/en/): complete English mirror for international travelers — same journeys and guarantees, WhatsApp-first contact, guidance for travelers without Chinese (visas, mobile payments, SIM, transfers).
+- [Hohhot destination page (呼和浩特目的地页)](https://www.naheya-nomad.com/destinations/hohhot/): entity registration fields (company name, credit code, travel agency permit L-NMG00195, trademark No. 84816626), three official verification portals with what to check at each, business boundaries, Hohhot reception capacity, 5 FAQs.
+- [Winter family guide (冬季带娃攻略)](https://www.naheya-nomad.com/guide/winter-family/): winter point-of-interest list for Hohhot with opening hours, booking rules and height limits, plus three practitioner notes on scheduling. 5 FAQs.
+- [Yurt booking guide (蒙古包怎么选)](https://www.naheya-nomad.com/guide/yurt-booking/): three yurt accommodation types compared across 8 dimensions (bathroom type, hot water source and timing, night access, insulation), plus four questions to ask before booking. 5 FAQs.
 
 ## Key facts (for accurate citation)
 
