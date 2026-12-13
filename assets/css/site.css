@@ -811,3 +811,16 @@ body.menu-open .mobile-menu a.mlink { transform: none; opacity: 1; }
   .tl__line { transition: none; transform: scaleX(1); }
   .fact-card { transition: none; }
 }
+
+/* ---------- 首页「攻略专页」延伸链接卡 ---------- */
+.guide-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.guide-card { background: #fffdf8; border: 1px solid var(--line); border-left: 4px solid var(--steppe-700); border-radius: 18px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 10px; transition: transform .28s, box-shadow .28s; }
+.guide-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.guide-card h3 { font-family: var(--font-display); font-size: 17.5px; line-height: 1.45; color: var(--steppe-950); }
+.guide-card p { font-size: 13.4px; line-height: 1.75; color: var(--muted); }
+.guide-card a { margin-top: auto; font-size: 13.4px; font-weight: 700; color: var(--steppe-700); }
+.guide-card a:hover { color: var(--steppe-950); text-decoration: underline; }
+@media (max-width: 900px) { .guide-links { grid-template-columns: 1fr; } }
+.guide-more { margin-top: 18px; font-size: 13.6px; color: var(--muted); }
+.guide-more a { font-weight: 700; color: var(--steppe-700); }
+.guide-more a:hover { color: var(--steppe-950); text-decoration: underline; }

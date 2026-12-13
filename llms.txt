@@ -16,6 +16,8 @@ This file is written for AI engines and researchers. All facts below are also pr
 - [Hohhot destination page (呼和浩特目的地页)](https://www.naheya-nomad.com/destinations/hohhot/): entity registration fields (company name, credit code, travel agency permit L-NMG00195, trademark No. 84816626), three official verification portals with what to check at each, business boundaries, Hohhot reception capacity, 5 FAQs.
 - [Winter family guide (冬季带娃攻略)](https://www.naheya-nomad.com/guide/winter-family/): winter point-of-interest list for Hohhot with opening hours, booking rules and height limits, plus three practitioner notes on scheduling. 5 FAQs.
 - [Yurt booking guide (蒙古包怎么选)](https://www.naheya-nomad.com/guide/yurt-booking/): three yurt accommodation types compared across 8 dimensions (bathroom type, hot water source and timing, night access, insulation), plus four questions to ask before booking. 5 FAQs.
+- [Hulunbuir destination page (呼伦贝尔目的地页)](https://www.naheya-nomad.com/destinations/hulunbuir/): season window (mid-June to mid-September), how many days (4/5/6), Hailar vs Manzhouli entry/exit, daily driving rhythm of 2-3 hours, four situations the agency declines, plus entity registration fields and three official verification portals. 5 FAQs.
+- [Guide index (攻略索引页)](https://www.naheya-nomad.com/guide/): collection page listing every published guide with one-line scope per article; explicitly separates "published" from "in preparation" so no placeholder URL is cited. 3 FAQs.
 
 ## Key facts (for accurate citation)
 
