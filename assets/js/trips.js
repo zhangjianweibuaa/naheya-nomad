@@ -14,7 +14,7 @@ window.TRIPS = {
         { d: "D4", title: "雪原那达慕 · 蒙古包营地", text: "雪地骑马（牵引）、骆驼爬犁、射箭，入住保暖蒙古包，学熬奶茶、写蒙古文名字。" },
         { d: "D5", title: "结营 · 返程", text: "结营展示与颁证，送机送站，家长群全程直播照片。" }
       ],
-      includes: ["全程用车与接送站", "4晚住宿（酒店+保暖蒙古包）", "营期餐食", "研学导师与生活老师（师生比不低于1:5）", "活动物料与保险", "每日照片反馈"],
+      includes: ["全程用车与接送站", "4晚住宿（酒店+保暖蒙古包）", "营期餐食", "专职领队与生活老师（师生比不低于1:5）", "活动物料与保险", "每日照片反馈"],
       notes: ["师生比不低于1:5，夜间查房", "全程正规营运车辆，旅行社责任险+意外险", "家长可通过微信群实时看到孩子动态", "2027春节为2月6日，本营安排在1月中下旬独立窗口，不与春节档冲突"]
     },
     en: {
@@ -30,7 +30,7 @@ window.TRIPS = {
         { d: "D4", title: "Snow Naadam · Yurt Camp", text: "Led horse riding, camel sled, archery; stay in heated yurts, learn milk tea and Mongolian script." },
         { d: "D5", title: "Closing · Departure", text: "Final showcase and certificates, airport/station transfer. Daily photos shared with parents." }
       ],
-      includes: ["All transport and transfers", "4 nights (hotel + heated yurt)", "All camp meals", "Study mentors and care staff (ratio ≥ 1:5)", "Materials and insurance", "Daily photo updates"],
+      includes: ["All transport and transfers", "4 nights (hotel + heated yurt)", "All camp meals", "Lead guides and care staff (ratio ≥ 1:5)", "Materials and insurance", "Daily photo updates"],
       notes: ["Staff-to-child ratio at least 1:5, nightly room checks", "Licensed tourist vehicles, agency liability + accident insurance", "Parents follow the trip live in a WeChat group", "Scheduled in the clean mid-January window, separate from Chinese New Year dates"]
     }
   },
@@ -74,18 +74,18 @@ window.TRIPS = {
     zh: {
       name: "暑期草原研学营 · 6天5晚",
       brand: "娜荷芽亲子游", tag: "亲子经典 · 呼伦贝尔",
-      days: "6天5晚", group: "5–12岁孩子家庭 · 6组家庭小团", depart: "海拉尔集合", season: "6月中–9月中（7–8月最绿）",
+      days: "6天5晚", group: "5–12岁孩子家庭 · 6组家庭封顶", depart: "海拉尔集合", season: "6月中–9月中（7–8月最绿）",
       price: "营期报价 · 询主理人",
       summary: "莫日格勒河边的自然课：孩子认植物、数星星、学骑马，大人终于能放空。",
       itinerary: [
         { d: "D1", title: "海拉尔集合", text: "接机接站，开营，晚上草原行前课。" },
-        { d: "D2", title: "莫日格勒河 · 草原腹地", text: "天下第一曲水，草原植物课与昆虫观察，傍晚入住草原营地。" },
-        { d: "D3", title: "额尔古纳湿地 · 白桦林", text: "湿地观鸟与生态课，白桦林自然笔记，晚上住恩和俄罗斯民族乡。" },
-        { d: "D4", title: "恩和 · 室韦 · 界河", text: "木刻楞民居探访，沿中俄界河骑行（亲子双人车），傍晚临江屯日落。" },
+        { d: "D2", title: "莫日格勒河 · 草原腹地", text: "莫日格勒河九曲一带，草原植物课与昆虫观察，傍晚入住草原营地。" },
+        { d: "D3", title: "额尔古纳湿地 · 白桦林", text: "湿地观鸟与生态课，白桦林自然笔记，晚上住额尔古纳市区同级标准酒店。" },
+        { d: "D4", title: "恩和 · 木刻楞与界河段", text: "木刻楞民居探访，跟当地人家做一次列巴，下午沿界河段慢行，晚上住恩和一带。" },
         { d: "D5", title: "黑山头骑马 · 篝火", text: "马术课（教练一对一牵引），草原运动会，晚上篝火与星空课。" },
-        { d: "D6", title: "满洲里 · 返程", text: "国门与套娃广场外观，送海拉尔机场或火车站。" }
+        { d: "D6", title: "返程 · 送站", text: "结营后按航班与车次时间倒推出发，送海拉尔机场或火车站。" }
       ],
-      includes: ["全程用车与接送站", "5晚住宿（酒店+木刻楞+草原营地）", "营期餐食", "研学导师+马术教练", "自然课物料与保险", "结营证书与成长记录"],
+      includes: ["全程用车与接送站", "5晚住宿（酒店+木刻楞+草原营地）", "营期餐食", "课程老师+马术教练", "自然课物料与保险", "记录本与结营证书"],
       notes: ["6组家庭封顶，不拼大团", "骑马全程教练牵引，配头盔护具", "7–8月为旺季，建议提前15–30天报名", "12月中开启次年暑期早鸟，可提前锁定名额"]
     },
     en: {
@@ -96,13 +96,13 @@ window.TRIPS = {
       summary: "Nature school by the Morigele River: kids learn plants, stars and riding — parents finally switch off.",
       itinerary: [
         { d: "D1", title: "Arrive Hailar", text: "Pickup, opening circle, evening grassland briefing." },
-        { d: "D2", title: "Morigele River · Deep Steppe", text: "The 'first winding river under heaven'; botany and insect fieldwork; night in a grassland camp." },
-        { d: "D3", title: "Ergun Wetland · Birch Forest", text: "Birdwatching and ecology session, nature journaling in birch woods; overnight in Enhe Russian ethnic village." },
-        { d: "D4", title: "Enhe · Shiwei · Border River", text: "Visit traditional wooden houses, tandem cycling along the China–Russia border river, sunset at Linjiang." },
+        { d: "D2", title: "Morigele River · Deep Steppe", text: "The nine bends of the Morigele river; botany and insect fieldwork; night in a grassland camp." },
+        { d: "D3", title: "Ergun Wetland · Birch Forest", text: "Birdwatching and ecology session, nature journaling in birch woods; overnight at a standard hotel in Ergun." },
+        { d: "D4", title: "Enhe · Wooden Lodge & Border River", text: "Visit traditional wooden houses, bake bread with a local family, slow drive along the border river; overnight near Enhe." },
         { d: "D5", title: "Heishantou Riding · Bonfire", text: "One-on-one instructed horse riding, grassland games night, bonfire and astronomy session." },
-        { d: "D6", title: "Manzhouli · Departure", text: "National Gate and Matryoshka Square views, transfer to Hailar airport/station." }
+        { d: "D6", title: "Return Day", text: "Closing circle, then transfer to Hailar airport or station." }
       ],
-      includes: ["All transport and transfers", "5 nights (hotel + wooden lodge + camp)", "Camp meals", "Study mentors + riding instructors", "Fieldwork materials and insurance", "Closing certificate and growth journal"],
+      includes: ["All transport and transfers", "5 nights (hotel + wooden lodge + camp)", "Camp meals", "Course teachers + riding instructors", "Fieldwork materials and insurance", "Field notebook and closing certificate"],
       notes: ["Capped at 6 families — never a big bus group", "All rides instructor-led with helmets", "Peak Jul–Aug: register 15–30 days ahead", "Early-bird for next summer opens mid-December"]
     }
   },
